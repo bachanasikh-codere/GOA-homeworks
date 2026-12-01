@@ -1,0 +1,20 @@
+.parent {
+    background-color:rgb(0, 115, 105) ;
+   justify-content: center;
+
+}
+
+.child {
+    height: 60px;
+    width: 60px;
+    border: solid black 1px ;
+    background-color:rgb(218, 120, 1) ;
+    display: inline-block;
+    margin: 6px;
+    padding:  10px;
+    text-align: center;
+    font-size: 20px;
+    
+}
+
+

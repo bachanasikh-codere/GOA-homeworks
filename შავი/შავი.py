@@ -1,35 +1,15 @@
-n=int(input("დაწერე მასივის სიგრძე : "))
-a=[]
-for i in range (n) :
-    a.appe0.nd(int(input("დაწერე რაიმე რიცხვი : ")))
-count = 1
-save = None
-for i in a :
-    if save == i:
-        count = count + 1
-    else :
-        if save is not None:
-            print(save, count )
-        count = 1
-        save = i
-print(save, count )
+n = int(input("შემოიტანე მასიცის სიგრძე: "))
+a = []
+for i in range(n):
+    a.append(int(input("დაწერე რაიმე რივცვები: ")))
 
+count = 0
 
+for i in range(1, n-1):
+    if a[i] > a[i-1] and a[i] > a[i+1]:
+        count += 1
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+print(count)
 
 
 

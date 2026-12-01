@@ -1,0 +1,19 @@
+.parent {
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.child {
+    background-color:rgb(255, 106, 0) ;
+    height: 200px;
+    width: 40px;
+    border: 1px solid black ;
+    margin: 3px ;
+    padding-top:30px ;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+
+}
